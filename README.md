@@ -35,7 +35,7 @@
 
 
 ## ABOUT ME <img src="https://emojis.slackmojis.com/emojis/images/1643516207/22334/look.gif?1643516207" width="22">
-I'm currently learning web development<br>Currently sharpening my skills through coding practice<br>Also exploring new technologies<br>I believe great ideas deserve great design<br>Building responsive and user-friendly websites<br>Every project is an opportunity to learn
+I'm currently learning web development<br>Currently sharpening my skills through coding practice<br>Also exploring new technologies<br>I believe great ideas deserve great design<br>Building responsive and user-friendly websites,Every project is an opportunity to learn
 
 
 ## ɢᴇᴛ ɪɴ ᴛᴏᴜᴄʜ <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="32"/>
