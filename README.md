@@ -1,4 +1,4 @@
-<h1>hello dears</h1>
+<h1>hello kartik's followers</h1>
 <p align="center">
   <a href="https://git.io/typing-svg">
     <img 
