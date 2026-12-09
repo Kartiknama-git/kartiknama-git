@@ -102,7 +102,8 @@ I'm currently learning web development<br>Currently sharpening my skills through
   <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=Kartiknama-git&theme=chartreuse-dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact" />
 </p>
 
-## ᴄᴏɴᴛʀɪʙᴜᴛɪᴏɴ <img src="https://emojis.slackmojis.com/emojis/images/1692206783/67533/extreme-teamwork.gif?1692206783" width="22">
+## ᴄᴏɴᴛʀɪʙᴜᴛɪᴏɴ 
+<img src="https://emojis.slackmojis.com/emojis/images/1692206783/67533/extreme-teamwork.gif?1692206783" width="22">
 <p align="center">
   <img src="https://github-readme-streak-stats-five-vert.vercel.app/?user=kartiknama-git&theme=dark&date_format=j%20M%5B%20Y%5D" alt="kartiknama" />
 </p>
